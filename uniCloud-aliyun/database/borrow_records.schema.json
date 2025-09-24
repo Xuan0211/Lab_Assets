@@ -1,0 +1,21 @@
+{
+	"bsonType": "object",
+	"required": ["borrower","assetName","date","quantity"],
+	"properties": {
+		"borrower": { "bsonType": "string", "description": "领用人姓名" },
+		"assetId": { "bsonType": ["string","null"], "description": "资产ID" },
+		"assetName": { "bsonType": "string", "description": "资产名称" },
+		"date": { "bsonType": "string", "description": "领用日期 YYYY-MM-DD" },
+		"quantity": { "bsonType": "int", "description": "数量" },
+		"location": { "bsonType": ["string","null"], "description": "存放地点" },
+		"accessories": { "bsonType": ["string","null"], "description": "附件说明" },
+		"photos": { "bsonType": ["array","null"], "items": { "bsonType": "object", "properties": { "fileID": {"bsonType":"string"}, "url": {"bsonType":"string"} } } },
+		"returned": { "bsonType": "bool", "description": "是否已归还" },
+		"returnDate": { "bsonType": ["string","null"] },
+		"locationAfter": { "bsonType": ["string","null"] },
+		"returnedBy": { "bsonType": ["string","null"], "description": "归还人姓名" },
+		"transferFrom": { "bsonType": ["string","null"], "description": "移交来源人" },
+		"createdAt": { "bsonType": ["int","long","null"] }
+	},
+	"permission": { "read": true, "create": true, "update": true, "delete": true }
+} 

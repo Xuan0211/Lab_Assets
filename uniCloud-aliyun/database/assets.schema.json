@@ -1,0 +1,22 @@
+{
+	"bsonType": "object",
+	"required": ["name", "model", "quantity", "category"],
+	"properties": {
+		"name": { "bsonType": "string", "description": "资产名称" },
+		"model": { "bsonType": "string", "description": "型号" },
+		"quantity": { "bsonType": "int", "description": "总数量" },
+		"inStock": { "bsonType": ["int","null"], "description": "当前库存" },
+		"price": { "bsonType": ["double","int","null"], "description": "价格" },
+		"category": { "bsonType": "string", "description": "分类" },
+		"accessories": { "bsonType": ["string","null"], "description": "附件说明" },
+		"images": { "bsonType": ["array","null"], "items": { "bsonType": "object", "properties": { "fileID": {"bsonType":"string"}, "url": {"bsonType":"string"} } } },
+		"location": { "bsonType": ["string","null"], "description": "存放位置" },
+		"createdAt": { "bsonType": ["int","long","null"], "description": "创建时间戳" }
+	},
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	}
+} 

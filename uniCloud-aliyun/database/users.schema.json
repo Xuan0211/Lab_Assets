@@ -1,0 +1,9 @@
+{
+	"bsonType": "object",
+	"required": ["realName"],
+	"properties": {
+		"realName": { "bsonType": "string" },
+		"createdAt": { "bsonType": ["int","long","null"] }
+	},
+	"permission": { "read": true, "create": true, "update": true, "delete": true }
+} 
